@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <title>💖 Dia das Mães - Te Amo Mãe! 🌸</title>
+</head>
+<body>
+    <!-- Canvas para partículas -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <div class="container">
+        <div class="heart-float">
+            <div class="heart">💖</div>
+        </div>
+        
+        <h1 id="frase">Frase para mamãe</h1>
+        
+        <div class="image-container">
+            <img src="imagem.jpg" alt="foto" id="imagem" onclick="proximafoto()">
+            <div class="image-glow"></div>
+        </div>
+        
+        <p class="dica">Clique na foto para ver a próxima ❤️</p>
+        
+        <div class="love-button" onclick="showLoveMessage()">
+            <span>Te Amo Mãe! 💕</span>
+        </div>
+    </div>
+
+    <!-- Mensagem especial -->
+    <div id="love-message" class="love-message hidden">
+        <div class="love-content">
+            <h2>Você é TUDO para mim! 🌟</h2>
+            <p>Mãe, você é meu mundo inteiro! Obrigado por tudo! 💖</p>
+            
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
